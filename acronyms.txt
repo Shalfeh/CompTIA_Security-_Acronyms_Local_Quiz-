@@ -1,0 +1,1307 @@
+AAA
+Authentication, Authorization, and Accounting
+A framework for controlling access to computer resources, enforcing policies, and auditing usage.
+
+CHAP
+Challenge Handshake Authentication Protocol
+A network authentication protocol that verifies a user or host using a three-way handshake and a shared secret, without sending the password over the network.
+
+ACL
+Access Control List
+A list of permissions attached to an object (e.g., a file or directory) that specifies which users or system processes are granted access to objects, as well as what operations are allowed on given objects.
+
+CIA
+Confidentiality, Integrity, Availability
+The three core principles of information security, forming the foundation for securing data and systems.
+
+AES
+Advanced Encryption Standard
+A symmetric encryption algorithm used to protect electronic data, widely adopted for its strong security.
+
+CIO
+Chief Information Officer
+A senior executive responsible for managing and implementing information and computer technologies.
+
+AES-256
+Advanced Encryption Standards 256-bit
+A specific key size of the AES algorithm, providing a very high level of encryption strength.
+
+CIRT
+Computer Incident Response Team
+A team responsible for responding to cybersecurity incidents, including detection, analysis, containment, eradication, and recovery.
+
+AH
+Authentication Header
+A protocol within IPSec that provides data integrity, data origin authentication, and an optional replay attack detection service.
+
+CMS
+Content Management System
+Software that helps users create, manage, and modify content on a website without the need for specialized technical knowledge.
+
+AI
+Artificial Intelligence
+The simulation of human intelligence processes by machines, especially computer systems, including learning, reasoning, and problem-solving.
+
+COOP
+Continuity of Operation Planning
+A plan to ensure that essential functions continue to operate during a wide range of emergencies or disruptions.
+
+AIS
+Automated Indicator Sharing
+A system that enables the automated exchange of cyber threat indicators between organizations.
+
+COPE
+Corporate Owned, Personally Enabled
+A mobile device policy where the organization owns the device, but employees can use it for personal activities.
+
+ALE
+Annualized Loss Expectancy
+The expected monetary loss for an asset over a one-year period, used in risk assessment.
+
+CP
+Contingency Planning
+A plan for emergency response, backup operations, and post-disaster recovery, ensuring business continuity.
+
+AP
+Access Point
+A networking hardware device that allows Wi-Fi devices to connect to a wired network.
+
+CRC
+Cyclical Redundancy Check
+An error-detecting code used to detect accidental changes to raw data.
+
+API
+Application Programming Interface
+A set of defined rules that enable different software applications to communicate with each other.
+
+CRL
+Certificate Revocation List
+A list of digital certificates that have been revoked by the issuing certificate authority before their scheduled expiration date.
+
+APT
+Advanced Persistent Threat
+A sophisticated, prolonged cyberattack where an intruder gains access to a network and remains undetected for an extended period.
+
+CSO
+Chief Security Officer
+A senior-level executive responsible for the overall security of an organization, including physical and digital security.
+
+ARO
+Annualized Rate of Occurrence
+The probability that a specific threat will occur in a single year, a component of ALE calculation.
+
+CSP
+Cloud Service Provider
+A third-party company that offers cloud-based computing services to customers over the internet.
+
+ARP
+Address Resolution Protocol
+A protocol used to resolve an IP address to a physical MAC address on a local area network.
+
+CSR
+Certificate Signing Request
+A block of encoded text that contains information about the certificate applicant and the public key, sent to a Certificate Authority to request a digital certificate.
+
+ASLR
+Address Space Layout Randomization
+A computer security technique involved in preventing exploitation of memory corruption vulnerabilities by randomly arranging the address space positions of key data areas.
+
+CSRF
+Cross-site Request Forgery
+An attack that forces an end-user to execute unwanted actions on a web application in which they're currently authenticated.
+
+ATT&CK
+Adversarial Tactics, Techniques, and Common Knowledge
+A globally accessible knowledge base of adversary tactics and techniques based on real-world observations.
+
+CSU
+Channel Service Unit
+A digital interface device that connects a data terminal equipment (DTE) device to a digital circuit.
+
+AUP
+Acceptable Use Policy
+A document outlining the rules and guidelines for proper use of an organization's technology and information resources.
+
+CTM
+Counter Mode
+A block cipher mode of operation that turns a block cipher into a stream cipher, encrypting data in blocks using a unique counter value for each block.
+
+AV
+Antivirus
+Software designed to detect, prevent, and remove malicious software.
+
+CTO
+Chief Technology Officer
+A senior executive responsible for an organization's technological development and IT operations.
+
+BASH
+Bourne Again Shell
+A Unix shell and command language, widely used as the default login shell for many Linux distributions.
+
+CVE
+Common Vulnerability Enumeration
+A list of publicly disclosed cybersecurity vulnerabilities and exposures, each identified by a unique ID.
+
+BCP
+Business Continuity Planning
+The process of creating systems of prevention and recovery to deal with potential threats to a company.
+
+CVSS
+Common Vulnerability Scoring System
+A free and open industry standard for assessing the severity of computer system security vulnerabilities.
+
+BGP
+Border Gateway Protocol
+A standardized exterior gateway protocol designed to exchange routing and reachability information among autonomous systems (AS) on the Internet.
+
+CYOD
+Choose Your Own Device
+A mobile device policy where employees can choose from a list of approved devices, which are then owned and managed by the organization.
+
+BIA
+Business Impact Analysis
+A systematic process to determine and evaluate the potential effects of an interruption to critical business operations as a result of a disaster, accident, or emergency.
+
+DAC
+Discretionary Access Control
+An access control model where the owner of an object has full control over the permissions to that object and can grant or revoke access to other users.
+
+BIOS
+Basic Input/Output System
+Firmware used to perform hardware initialization during the booting process and to provide runtime services for operating systems and programs.
+
+DBA
+Database Administrator
+An IT professional responsible for the design, implementation, maintenance, and repair of an organization's databases.
+
+BPA
+Business Partners Agreement
+A legal agreement between two or more parties that defines the terms and conditions of their partnership, often used in the context of data sharing and security.
+
+DDoS
+Distributed Denial of Service
+A cyberattack where multiple compromised computer systems attack a target, such as a server, website or other network resource, and cause a denial of service for users of the targeted resource.
+
+BPDU
+Bridge Protocol Data Unit
+Data messages exchanged between switches to detect loops in a network topology.
+
+DEP
+Data Execution Prevention
+A system-level memory protection feature that marks certain memory areas as non-executable, preventing malicious code from running in those areas.
+
+BYOD
+Bring Your Own Device
+A mobile device policy where employees use their personal devices for work-related activities.
+
+DES
+Digital Encryption Standard
+An outdated symmetric-key algorithm for the encryption of electronic data, now considered insecure for most applications due to its small key size.
+
+CA
+Certificate Authority
+A trusted entity that issues digital certificates, verifying the identity of individuals, organizations, and websites.
+
+DHCP
+Dynamic Host Configuration Protocol
+A network management protocol used on Internet Protocol (IP) networks for automatically assigning IP addresses and other communication parameters to devices connected to the network.
+
+CAPTCHA
+Completely Automated Public Turing Test to Tell Computers and Humans Apart
+A type of challenge-response test used in computing to determine whether or not the user is human.
+
+DHE
+Diffie-Hellman Ephemeral
+A variant of the Diffie-Hellman key exchange that generates new public/private key pairs for each session, providing perfect forward secrecy.
+
+CAR
+Corrective Action Report
+A document used to record and track issues, deviations, or non-conformances and the actions taken to resolve them.
+
+DKIM
+DomainKeys Identified Mail
+An email authentication method designed to detect forged sender addresses in emails, often used to combat email spoofing.
+
+CASB
+Cloud Access Security Broker
+Software or hardware that acts as an intermediary between users and cloud service providers, providing security policy enforcement.
+
+DLL
+Dynamic Link Library
+A Microsoft implementation of the shared library concept, containing code and data that can be used by multiple programs simultaneously.
+
+CBC
+Cipher Block Chaining
+A mode of operation for block ciphers where each block of plaintext is XORed with the previous ciphertext block before being encrypted, providing a chaining mechanism.
+
+DLP
+Data Loss Prevention
+A set of tools and processes used to ensure that sensitive data is not lost, misused, or accessed by unauthorized users.
+
+CCMP
+Counter Mode/CBC-MAC Protocol
+An encryption protocol for wireless local area networks (WLANs) that uses AES to provide data confidentiality and integrity.
+
+DMARC
+Domain Message Authentication Reporting and Conformance
+An email authentication protocol that builds on SPF and DKIM to give email senders the ability to protect their domain from unauthorized use.
+
+CCTV
+Closed-circuit Television
+A television system in which signals are not publicly distributed but are monitored, primarily for surveillance and security purposes.
+
+DNAT
+Destination Network Address Translation
+A type of network address translation where the destination IP address of a packet is changed, commonly used to forward incoming traffic to internal servers.
+
+CERT
+Computer Emergency Response Team
+An expert group that handles computer security incidents, often affiliated with a national or governmental body.
+
+DNS
+Domain Name System
+A hierarchical and decentralized naming system for computers, services, or other resources connected to the Internet or a private network.
+
+CFB
+Cipher Feedback
+A mode of operation for block ciphers that makes them into a self-synchronizing stream cipher, where the previous ciphertext block is encrypted and the output is XORed with the plaintext to produce the current ciphertext.
+
+DoS
+Denial of Service
+A cyberattack in which the perpetrator seeks to make a machine or network resource unavailable to its intended users by temporarily or indefinitely disrupting services of a host connected to the Internet.
+
+DPO
+Data Privacy Officer
+An independent expert on data protection who ensures that an organization adheres to data protection laws and regulations.
+
+DRP
+Disaster Recovery Plan
+A documented process or set of procedures to recover and protect a business IT infrastructure in the event of a disaster.
+
+DSA
+Digital Signature Algorithm
+A Federal Information Processing Standard (FIPS) for digital signatures, used to verify the authenticity and integrity of digital messages.
+
+DSL
+Digital Subscriber Line
+A family of technologies that are used to transmit digital data over telephone lines.
+
+EAP
+Extensible Authentication Protocol
+An authentication framework frequently used in wireless networks and point-to-point connections, supporting multiple authentication methods.
+
+ECB
+Electronic Code Book
+A simple mode of operation for block ciphers where each block of plaintext is encrypted independently, making it susceptible to pattern analysis.
+
+ECC
+Elliptic Curve Cryptography
+An approach to public-key cryptography based on the algebraic structure of elliptic curves over finite fields, offering strong security with smaller key sizes.
+
+ECDHE
+Elliptic Curve Diffie-Hellman Ephemeral
+An ephemeral key exchange protocol that uses elliptic curve cryptography, providing perfect forward secrecy for secure communication.
+
+ECDSA
+Elliptic Curve Digital Signature Algorithm
+A variant of the Digital Signature Algorithm (DSA) which uses elliptic curve cryptography, providing digital signatures for data integrity and authenticity.
+
+EDR
+Endpoint Detection and Response
+An integrated security solution that continuously monitors and collects data from endpoint devices to detect and respond to cyber threats.
+
+EFS
+Encrypted File System
+A feature of Windows that enables transparent encryption of files and folders on NTFS file systems.
+
+ERP
+Enterprise Resource Planning
+A system that integrates all facets of an operation, including product planning, development, manufacturing, sales and marketing, in a single database, management, and application system.
+
+ESN
+Electronic Serial Number
+A unique identification number embedded in wireless phones by the manufacturer, used to identify the phone on a cellular network.
+
+ESP
+Encapsulated Security Payload
+A protocol within IPSec that provides confidentiality, data origin authentication, connectionless integrity, an anti-replay service, and limited traffic flow confidentiality.
+
+FACL
+File System Access Control List
+A list of permissions that defines access rights to files and directories, similar to ACL but specifically for file systems.
+
+FDE
+Full Disk Encryption
+A security method that encrypts all data on a hard drive, protecting information even if the drive is removed from the system.
+
+FIM
+File Integrity Management
+A security process that monitors and detects unauthorized changes to critical system files, configurations, and content.
+
+FPGA
+Field Programmable Gate Array
+An integrated circuit designed to be configured by a customer or a designer after manufacturing, allowing for flexible hardware customization.
+
+FRR
+False Rejection Rate
+In biometrics, the rate at which legitimate users are incorrectly rejected by an authentication system.
+
+FTP
+File Transfer Protocol
+A standard network protocol used for the transfer of computer files between a client and server on a computer network.
+
+FTPS
+Secured File Transfer Protocol
+An extension of FTP that adds support for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) cryptographic protocols.
+
+GCM
+Galois Counter Mode
+A mode of operation for authenticated encryption that provides both confidentiality and integrity, widely used in modern cryptographic protocols.
+
+GDPR
+General Data Protection Regulation
+A regulation in EU law on data protection and privacy in the European Union and the European Economic Area, regulating the processing of personal data.
+
+GPG
+Gnu Privacy Guard
+A free software implementation of the OpenPGP standard, used for encrypting and signing data and communications.
+
+GPO
+Group Policy Object
+A collection of settings that define how computers and users behave in an Active Directory environment, used for centralized management.
+
+GPS
+Global Positioning System
+A satellite-based navigation system that provides location and time information anywhere on or near the Earth where there is an unobstructed line of sight to four or more GPS satellites.
+
+GPU
+Graphics Processing Unit
+A specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device.
+
+GRE
+Generic Routing Encapsulation
+A tunneling protocol developed by Cisco Systems that can encapsulate a wide variety of network layer protocols inside virtual point-to-point links over an Internet Protocol internetwork.
+
+HA
+High Availability
+A characteristic of a system, which aims to ensure an agreed level of operational performance, usually uptime, for a higher than normal period.
+
+HDD
+Hard Disk Drive
+An electromechanical data storage device that stores and retrieves digital data using rapidly rotating platters coated with magnetic material.
+
+HIDS
+Host-based Intrusion Detection System
+An intrusion detection system that monitors and analyzes the internals of a computing system as well as the network packets on its network interfaces.
+
+HIPS
+Host-based Intrusion Prevention System
+An intrusion prevention system that monitors and analyzes the internals of a computing system to prevent malicious activity.
+
+HMAC
+Hashed Message Authentication Code
+A specific type of message authentication code (MAC) involving a cryptographic hash function and a secret cryptographic key, used to verify data integrity and authenticity.
+
+HOTP
+HMAC-based One-time Password
+An algorithm for generating one-time passwords based on HMAC, where the password changes each time it is used.
+
+HSM
+Hardware Security Module
+A physical computing device that safeguards and manages digital keys for strong authentication and provides cryptoprocessing.
+
+HTML
+Hypertext Markup Language
+The standard markup language for documents designed to be displayed in a web browser.
+
+HTTP
+Hypertext Transfer Protocol
+The underlying protocol used by the World Wide Web, defining how messages are formatted and transmitted, and what actions web servers and browsers should take in response to various commands.
+
+HTTPS
+Hypertext Transfer Protocol Secure
+An extension of HTTP that provides secure communication over a computer network, widely used on the Internet.
+
+HVAC
+Heating, Ventilation Air Conditioning
+The technology of indoor and vehicular environmental comfort, providing thermal comfort and acceptable indoor air quality.
+
+IaaS
+Infrastructure as a Service
+A cloud computing service model that provides virtualized computing resources over the internet, such as virtual machines, storage, and networks.
+
+IaC
+Infrastructure as Code
+The process of managing and provisioning computer data centers through machine-readable definition files, rather than physical hardware configuration or interactive configuration tools.
+
+IAM
+Identity and Access Management
+A framework of policies and technologies for ensuring that the right individuals have the right access to the right resources at the right time and for the right reasons.
+
+ICMP
+Internet Control Message Protocol
+A supporting protocol in the Internet Protocol suite, used by network devices to send error messages and operational information.
+
+ICS
+Industrial Control Systems
+Computer-based systems that monitor and control industrial processes, such as those in manufacturing, power generation, and water treatment.
+
+IDEA
+International Data Encryption Algorithm
+A symmetric-key block cipher designed to replace DES, known for its strong security properties.
+
+IDF
+Intermediate Distribution Frame
+A cable rack or enclosure that connects the main communication lines to individual user devices, often used in telecommunications and data networks.
+
+IdP
+Identity Provider
+A system entity that creates, maintains, and manages identity information for principals and provides authentication services to other service providers within a distributed network.
+
+IDS
+Intrusion Detection System
+A device or software application that monitors a network or systems for malicious activity or policy violations and alerts when such activity is detected.
+
+IEEE
+Institute of Electrical and Electronics Engineers
+A professional association for electronic engineering and electrical engineering, dedicated to advancing technological innovation and excellence.
+
+IKE
+Internet Key Exchange
+The protocol used to set up a security association (SA) in the IPSec protocol suite, enabling secure communication.
+
+IM
+Instant Messaging
+A type of online chat that offers real-time text transmission over the Internet.
+
+IMAP
+Internet Message Access Protocol
+A standard protocol for accessing email from a local server, allowing users to view and manage emails on the server without downloading them.
+
+IoC
+Indicators of Compromise
+Forensic data, such as data found in system or network log entries or a file, that identifies potentially malicious activity on a system or network.
+
+IoT
+Internet of Things
+The inter-networking of physical devices, vehicles, home appliances, and other items embedded with electronics, software, sensors, actuators, and network connectivity which enables these objects to collect and exchange data.
+
+IP
+Internet Protocol
+The principal communications protocol in the Internet protocol suite for relaying datagrams across network boundaries.
+
+IPS
+Intrusion Prevention System
+A network security device that monitors network or system activities for malicious activity and can automatically take action to prevent or block detected threats.
+
+IPSec
+Internet Protocol Security
+A suite of protocols for securing Internet Protocol (IP) communications by authenticating and encrypting each IP packet of a communication session.
+
+IR
+Incident Response
+An organized approach to addressing and managing the aftermath of a security breach or cyberattack.
+
+IRC
+Internet Relay Chat
+An application layer protocol for real-time text messaging or synchronous conferencing.
+
+IRP
+Incident Response Plan
+A detailed set of procedures and guidelines for an organization to follow when responding to a cybersecurity incident.
+
+ISO
+International Standards Organization
+An international standard-setting body composed of representatives from various national standards organizations, developing and publishing various standards.
+
+ISP
+Internet Service Provider
+An organization that provides services for accessing, using, or participating in the Internet.
+
+ISSO
+Information Systems Security Officer
+A role responsible for ensuring that an organization's information systems are secure and compliant with security policies and regulations.
+
+IV
+Initialization Vector
+A fixed-size input to a cryptographic primitive that is typically required to be random or pseudorandom, used to ensure that identical plaintexts produce different ciphertexts.
+
+KDC
+Key Distribution Center
+A network service that supplies session keys to users and applications, often used in Kerberos authentication.
+
+KEK
+Key Encryption Key
+A cryptographic key that is used to encrypt or decrypt other keys, providing a layer of protection for sensitive keys.
+
+L2TP
+Layer 2 Tunneling Protocol
+A tunneling protocol used to support virtual private networks (VPNs) or as part of the delivery of services by ISPs.
+
+LAN
+Local Area Network
+A computer network that interconnects computers within a limited area such as a residence, school, laboratory, university campus, or office building.
+
+LDAP
+Lightweight Directory Access Protocol
+An open, vendor-neutral, industry standard application protocol for accessing and maintaining distributed directory information services.
+
+LEAP
+Lightweight Extensible Authentication Protocol
+A proprietary EAP method developed by Cisco, designed for secure wireless authentication but now considered less secure.
+
+MaaS
+Monitoring as a Service
+A cloud computing service model where monitoring capabilities are provided as a service, allowing users to monitor their applications and infrastructure without managing the monitoring tools.
+
+MAC
+Mandatory Access Control
+An access control model where the operating system or security kernel enforces access rules, and users cannot override these rules.
+
+MAC
+Media Access Control
+A unique identifier assigned to network interfaces for communications within a network segment.
+
+MAC
+Message Authentication Code
+A short piece of information used to authenticate a message—in other words, to confirm that the message came from the stated sender and has not been changed.
+
+MAN
+Metropolitan Area Network
+A computer network that interconnects users with computer resources in a geographic area larger than a local area network (LAN) but smaller than a wide area network (WAN).
+
+MBR
+Master Boot Record
+A special type of boot sector at the very beginning of partitioned computer mass storage devices, used for booting operating systems.
+
+MD5
+Message Digest 5
+A widely used cryptographic hash function producing a 128-bit (16-byte) hash value, now considered cryptographically broken and unsuitable for security purposes.
+
+MDF
+Main Distribution Frame
+A signal distribution frame or cable rack used to connect telecommunications cables to other equipment.
+
+MDM
+Mobile Device Management
+Software that allows organizations to manage, monitor, and secure mobile devices used by employees.
+
+MFA
+Multifactor Authentication
+An authentication method that requires the user to provide two or more verification factors to gain access to a resource.
+
+MFD
+Multifunction Device
+An office machine which incorporates the functionality of multiple devices in one, such as a printer, copier, scanner, and fax machine.
+
+MFP
+Multifunction Printer
+A device that combines the functions of a printer, copier, scanner, and sometimes fax machine.
+
+ML
+Machine Learning
+A subset of artificial intelligence that involves training algorithms on data to enable systems to learn from experience without being explicitly programmed.
+
+MMS
+Multimedia Message Service
+A standard way to send messages that include multimedia content (images, audio, video) to and from mobile phones.
+
+MOA
+Memorandum of Agreement
+A document written between parties to cooperatively work together on an agreed upon objective or by stating a common purpose.
+
+MOU
+Memorandum of Understanding
+A formal agreement between two or more parties, often used when parties are not legally bound but are committed to a common course of action.
+
+MPLS
+Multi-protocol Label Switching
+A routing technique in telecommunications networks that directs data from one network node to the next based on short path labels rather than long network addresses.
+
+MSA
+Master Service Agreement
+A contract that outlines the terms that will govern future agreements or transactions between two parties.
+
+MSCHAP
+Microsoft Challenge Handshake Authentication Protocol
+A Microsoft-specific version of CHAP, used for authenticating dial-up and VPN connections.
+
+MSP
+Managed Service Provider
+A company that remotely manages a customer's IT infrastructure and/or end-user systems.
+
+MSSP
+Managed Security Service Provider
+A company that provides outsourced monitoring and management of security devices and systems.
+
+MTBF
+Mean Time Between Failures
+The predicted elapsed time between inherent failures of a mechanical or electronic system, used as a measure of reliability.
+
+MTTF
+Mean Time to Failure
+The expected time until the first failure of a non-repairable system, used to estimate the lifespan of a component.
+
+MTTR
+Mean Time to Recover
+The average time it takes to recover from a product or system failure, including the time to diagnose and repair.
+
+MTU
+Maximum Transmission Unit
+The largest size packet or frame that can be sent in a network layer protocol such as IP.
+
+NAC
+Network Access Control
+A computer networking solution that uses a set of protocols to define and implement a policy that describes how to secure access to network nodes by devices when they initially attempt to access the network.
+
+NAT
+Network Address Translation
+A method of remapping one IP address space into another by modifying network address information in the IP header of packets while they are in transit across a traffic routing device.
+
+NDA
+Non-disclosure Agreement
+A legal contract between at least two parties that outlines confidential material, knowledge, or information that the parties wish to share with one another for certain purposes, but wish to restrict access to.
+
+NFC
+Near Field Communication
+A set of communication protocols for communication between two electronic devices over a distance of 4 cm (1.5 in) or less, often used for contactless payments.
+
+NGFW
+Next-generation Firewall
+A part of the third generation of firewall technology, combining a traditional firewall with other network device filtering functionalities, such as an application firewall using deep packet inspection.
+
+NIDS
+Network-based Intrusion Detection System
+An intrusion detection system that monitors network traffic for suspicious activity or policy violations.
+
+NIPS
+Network-based Intrusion Prevention System
+An intrusion prevention system that monitors network traffic for suspicious activity and actively blocks or prevents detected threats.
+
+NIST
+National Institute of Standards & Technology
+A physical sciences laboratory and non-regulatory agency of the United States Department of Commerce, promoting U.S. innovation and industrial competitiveness by advancing measurement science, standards, and technology.
+
+NTFS
+New Technology File System
+The standard file system of Windows NT and its successors, providing features like security descriptors, encryption, and journaling.
+
+NTLM
+New Technology LAN Manager
+A suite of Microsoft security protocols that provide authentication, integrity, and confidentiality for users and computers.
+
+NTP
+Network Time Protocol
+A networking protocol for clock synchronization between computer systems over packet-switched, variable-latency data networks.
+
+OAUTH
+Open Authorization
+An open standard for access delegation, commonly used as a way for Internet users to grant websites or applications access to their information on other websites without giving them the passwords.
+
+OCSP
+Online Certificate Status Protocol
+An Internet protocol used for obtaining the revocation status of an X.509 digital certificate.
+
+OID
+Object Identifier
+A unique identifier used in telecommunications and computer networking to name any object or entity.
+
+OS
+Operating System
+System software that manages computer hardware and software resources and provides common services for computer programs.
+
+OSINT
+Open-source Intelligence
+Intelligence collected from publicly available sources.
+
+OSPF
+Open Shortest Path First
+A routing protocol for Internet Protocol (IP) networks, which works by finding the shortest path for data packets within a single autonomous system.
+
+OT
+Operational Technology
+Hardware and software that detects or causes a change through the direct monitoring and/or control of physical devices, processes, and events in the enterprise.
+
+OTA
+Over the Air
+The wireless transmission of data, often used for software updates to mobile devices.
+
+OVAL
+Open Vulnerability Assessment Language
+An international information security standard to promote open and publicly available security content, and to standardize the transfer of this information across the entire spectrum of security tools and services.
+
+P12
+PKCS #12
+A file format for storing many cryptography objects as a single file, often used to bundle a private key with its corresponding X.509 certificate.
+
+P2P
+Peer to Peer
+A decentralized communications model in which each party has equivalent capabilities and can initiate a communication session.
+
+PaaS
+Platform as a Service
+A cloud computing service model that provides a platform allowing customers to develop, run, and manage applications without the complexity of building and maintaining the infrastructure typically associated with developing and launching an app.
+
+PAC
+Proxy Auto Configuration
+A file that defines how web browsers and other user agents can automatically choose the appropriate proxy server for fetching a given URL.
+
+PAM
+Privileged Access Management
+A comprehensive solution for managing and securing privileged accounts and access within an organization.
+
+PAM
+Pluggable Authentication Modules
+A mechanism that allows system administrators to choose how applications authenticate users, providing flexibility in authentication methods.
+
+PAP
+Password Authentication Protocol
+A simple authentication protocol that authenticates a user by transmitting the password in plaintext, making it insecure.
+
+PAT
+Port Address Translation
+A type of network address translation that allows multiple devices on a private network to share a single public IP address, by mapping different port numbers.
+
+PBKDF2
+Password-based Key Derivation Function 2
+A key derivation function that reduces the vulnerability of encrypted keys to brute-force attacks by making key derivation computationally intensive.
+
+PBX
+Private Branch Exchange
+A private telephone network used within a company or organization.
+
+PCAP
+Packet Capture
+The process of intercepting and logging traffic that passes over a digital network or part of a network.
+
+PCI DSS
+Payment Card Industry Data Security Standard
+A set of security standards designed to ensure that all companies that process, store, or transmit credit card information maintain a secure environment.
+
+PDU
+Power Distribution Unit
+A device fitted with multiple outputs designed to distribute electric power to computers or networking equipment within a rack.
+
+PEAP
+Protected Extensible Authentication Protocol
+A protocol that encapsulates EAP within a Transport Layer Security (TLS) tunnel, providing secure authentication for wireless networks.
+
+PED
+Personal Electronic Device
+A portable electronic device that can be used for personal purposes, such as smartphones, tablets, and laptops.
+
+PEM
+Privacy Enhanced Mail
+A standard format for storing and sending cryptographic keys, certificates, and other data, often used for secure email.
+
+PFS
+Perfect Forward Secrecy
+A property of secure communication protocols that ensures that if a session key is compromised, it will not compromise any past or future session keys.
+
+PGP
+Pretty Good Privacy
+A cryptographic program that provides cryptographic privacy and authentication for data communication, often used for email encryption.
+
+PHI
+Personal Health Information
+Any information about health status, provision of health care, or payment for health care that is created or collected by a "covered entity" and can be linked to an individual.
+
+PII
+Personally Identifiable Information
+Information that can be used to identify, contact, or locate a single person, or can be used with other sources to identify a single individual.
+
+PIV
+Personal Identity Verification
+A U.S. government standard for smart cards that enables secure identity management and authentication.
+
+PKCS
+Public Key Cryptography Standards
+A group of standards created by RSA Laboratories, defining how to implement public-key cryptography.
+
+PKI
+Public Key Infrastructure
+A set of roles, policies, and procedures needed to create, manage, distribute, use, store, and revoke digital certificates and manage public-key encryption.
+
+POP
+Post Office Protocol
+An application-layer Internet standard protocol used by local email clients to retrieve email from a remote server over a TCP/IP connection.
+
+POTS
+Plain Old Telephone Service
+The voice-grade telephone service that remains the basic form of residential and small business service connection to the telephone network in most parts of the world.
+
+PPP
+Point-to-Point Protocol
+A data link layer (layer 2) communications protocol used to establish a direct connection between two nodes.
+
+PPTP
+Point-to-Point Tunneling Protocol
+An obsolete method for implementing virtual private networks (VPNs), known for its security vulnerabilities.
+
+PSK
+Pre-shared Key
+A secret key that has been shared between two parties prior to its use in a cryptographic system, used for authentication.
+
+PTZ
+Pan-tilt-zoom
+A type of camera that can pan (move horizontally), tilt (move vertically), and zoom in or out, often used in surveillance systems.
+
+PUP
+Potentially Unwanted Program
+Software that a user may not want on their computer, even if it is not technically malicious, often bundled with other software.
+
+RA
+Recovery Agent
+A designated user or system that can decrypt data encrypted by other users, often used in enterprise environments for data recovery.
+
+RA
+Registration Authority
+An entity that assists a Certificate Authority (CA) in the process of issuing digital certificates by verifying the identity of certificate applicants.
+
+RACE
+Research and Development in Advanced Communications Technologies in Europe
+A European Union program focused on developing advanced communication technologies.
+
+RAD
+Rapid Application Development
+A software development methodology that emphasizes rapid prototyping and iterative development, aiming for faster project completion.
+
+RADIUS
+Remote Authentication Dial-in User Service
+A networking protocol that provides centralized Authentication, Authorization, and Accounting (AAA) management for users connecting to a network service.
+
+RAID
+Redundant Array of Inexpensive Disks
+A data storage virtualization technology that combines multiple physical disk drive components into one or more logical units for the purposes of data redundancy, performance improvement, or both.
+
+RAS
+Remote Access Server
+A server that enables users to remotely connect to a network.
+
+RAT
+Remote Access Trojan
+A type of malware that allows an attacker to remotely control a compromised computer.
+
+RBAC
+Role-based Access Control
+An access control model where permissions are assigned to roles, and users are assigned to roles, simplifying access management.
+
+RBAC
+Rule-based Access Control
+An access control model where access decisions are based on a set of rules or policies.
+
+RC4
+Rivest Cipher version 4
+A stream cipher widely used in various protocols, but now considered insecure due to various vulnerabilities.
+
+RDP
+Remote Desktop Protocol
+A proprietary protocol developed by Microsoft, which provides a user with a graphical interface to connect to another computer over a network connection.
+
+RFID
+Radio Frequency Identifier
+The use of radio waves to passively identify a tagged object, often used in inventory management and access control systems.
+
+RIPEMD
+RACE Integrity Primitives Evaluation Message Digest
+A family of cryptographic hash functions, used for data integrity verification.
+
+ROI
+Return on Investment
+A performance measure used to evaluate the efficiency of an investment or to compare the efficiency of several different investments.
+
+RPO
+Recovery Point Objective
+The maximum tolerable period in which data might be lost from an IT service due to a major incident.
+
+RSA
+Rivest, Shamir, & Adleman
+A public-key cryptosystem widely used for secure data transmission, based on the difficulty of factoring large numbers.
+
+RTBH
+Remotely Triggered Black Hole
+A technique used to mitigate denial-of-service (DoS) attacks by dropping unwanted traffic at the network edge.
+
+RTO
+Recovery Time Objective
+The maximum tolerable length of time that a computer system, application, or network can be down after a disaster or disruption.
+
+RTOS
+Real-time Operating System
+An operating system intended for applications with strict time constraints, such as industrial control systems.
+
+RTP
+Real-time Transport Protocol
+A network protocol for delivering audio and video over IP networks, often used in streaming media and teleconferencing.
+
+S/MIME
+Secure/Multipurpose Internet Mail Extensions
+A standard for public key encryption and signing of MIME data, used to secure email communications.
+
+SaaS
+Software as a Service
+A software licensing and delivery model in which software is licensed on a subscription basis and is centrally hosted.
+
+SAE
+Simultaneous Authentication of Equals
+A secure key establishment protocol used in Wi-Fi Protected Access 3 (WPA3) to provide stronger authentication.
+
+SAML
+Security Assertions Markup Language
+An XML-based standard for exchanging authentication and authorization data between security domains, often used for single sign-on.
+
+SAN
+Storage Area Network
+A dedicated high-speed network that provides access to consolidated, block-level data storage.
+
+SAN
+Subject Alternative Name
+An extension to X.509 certificates that allows various values (like domain names, IP addresses, email addresses) to be associated with a single certificate.
+
+SASE
+Secure Access Service Edge
+A cybersecurity model that converges networking and security functions into a single, cloud-delivered service.
+
+SCADA
+Supervisory Control and Data Acquisition
+A control system architecture that uses computers, networked data communications, and graphical user interfaces for high-level process supervisory management, but uses other peripheral devices such as programmable logic controllers (PLC) and discrete PID controllers to interface with process plant or machinery.
+
+SCAP
+Security Content Automation Protocol
+A suite of specifications that standardize the way security software products communicate security-related information.
+
+SCEP
+Simple Certificate Enrollment Protocol
+A protocol for enrolling certificates to devices, often used in conjunction with a Certificate Authority.
+
+SD-WAN
+Software-defined Wide Area Network
+A virtual WAN architecture that allows enterprises to leverage any combination of transport services—including MPLS, LTE and broadband internet services—to securely connect users to applications.
+
+SDK
+Software Development Kit
+A set of software development tools that allows for the creation of applications for a certain software package, software framework, hardware platform, computer system, video game console, operating system, or similar development platform.
+
+SDLC
+Software Development Lifecycle
+A process used by the software industry to design, develop and test high quality software.
+
+SDLM
+Software Development Lifecycle Methodology
+A framework that defines the steps involved in the development of software, from initial planning to deployment and maintenance.
+
+SDN
+Software-defined Networking
+An architecture that aims to make networks agile and flexible, by separating the network's control plane from the data plane.
+
+SELinux
+Security-enhanced Linux
+A Linux kernel security module that provides a mechanism for supporting access control security policies, including mandatory access controls (MAC).
+
+SED
+Self-encrypting Drives
+Hard drives that automatically encrypt all data written to them, providing hardware-based encryption.
+
+SEH
+Structured Exception Handler
+A mechanism in Microsoft Windows that allows programs to handle hardware and software exceptions.
+
+SFTP
+Secured File Transfer Protocol
+A network protocol that provides file access, file transfer, and file management functionalities over any reliable data stream.
+
+SHA
+Secure Hashing Algorithm
+A family of cryptographic hash functions published by the National Institute of Standards and Technology (NIST) as a U.S. Federal Information Processing Standard (FIPS).
+
+SHTTP
+Secure Hypertext Transfer Protocol
+An extension to HTTP that provides secure communication, though largely superseded by HTTPS.
+
+SIEM
+Security Information and Event Management
+A security solution that combines security information management (SIM) and security event management (SEM) functions into one security management system.
+
+SIM
+Subscriber Identity Module
+An integrated circuit that securely stores the international mobile subscriber identity (IMSI) number and its related key, used to identify and authenticate subscribers on mobile telephony devices.
+
+SLA
+Service-level Agreement
+A contract between a service provider and a customer that specifies the level of service expected from the provider.
+
+SLE
+Single Loss Expectancy
+The monetary loss expected from a single occurrence of a risk event, a component of ALE calculation.
+
+SMS
+Short Message Service
+A text messaging service component of most telephone, Internet, and mobile device systems.
+
+SMTP
+Simple Mail Transfer Protocol
+An Internet standard communication protocol for electronic mail transmission or mail sending.
+
+SMTPS
+Simple Mail Transfer Protocol Secure
+SMTP over SSL/TLS, providing secure email transmission.
+
+SNMP
+Simple Network Management Protocol
+An Internet Standard protocol for collecting and organizing information about managed devices on IP networks and for modifying that information to change device behavior.
+
+SOAP
+Simple Object Access Protocol
+A messaging protocol specification for exchanging structured information in the implementation of web services in computer networks.
+
+SOAR
+Security Orchestration, Automation, Response
+A stack of software programs that help organizations collect data about security threats and respond to security incidents without human assistance.
+
+SoC
+System on Chip
+An integrated circuit that integrates all components of a computer or other electronic system into a single chip.
+
+SOC
+Security Operations Center
+A centralized function within an organization that employs people, processes, and technology to continuously monitor and improve an organization's security posture and prevent, detect, analyze, and respond to cybersecurity incidents.
+
+SOW
+Statement of Work
+A document routinely used in the field of project management, defining project-specific activities, deliverables and timelines for a vendor providing services to the client.
+
+SPF
+Sender Policy Framework
+An email authentication method designed to detect forging sender addresses during email delivery.
+
+SPIM
+Spam over Internet Messaging
+Unsolicited commercial instant messages, similar to email spam.
+
+SQL
+Structured Query Language
+A domain-specific language used in programming and designed for managing data held in a relational database management system (RDBMS), or for stream processing in a relational data stream management system (RDSMS).
+
+SQLi
+SQL Injection
+A code injection technique used to attack data-driven applications, in which malicious SQL statements are inserted into an entry field for execution.
+
+SRTP
+Secure Real-Time Protocol
+A profile of RTP (Real-time Transport Protocol) that adds security features such as confidentiality, message authentication, and replay protection to RTP traffic.
+
+SSD
+Solid State Drive
+A solid-state storage device that uses integrated circuit assemblies as memory to store data persistently.
+
+SSH
+Secure Shell
+A cryptographic network protocol for operating network services securely over an unsecured network, commonly used for remote command-line login.
+
+SSL
+Secure Sockets Layer
+An older cryptographic protocol that provides secure communication over a computer network, largely superseded by TLS.
+
+SSO
+Single Sign-on
+An authentication scheme that allows a user to log in with a single ID and password to gain access to multiple related yet independent software systems.
+
+STIX
+Structured Threat Information Exchange
+A standardized language for conveying cyber threat intelligence.
+
+SWG
+Secure Web Gateway
+A network security solution that filters unwanted software/malware from user-initiated web traffic and enforces corporate and regulatory policy.
+
+TACACS+
+Terminal Access Controller Access Control System
+A proprietary protocol developed by Cisco that provides centralized authentication, authorization, and accounting (AAA) services, often used for network device administration.
+
+TAXII
+Trusted Automated Exchange of Indicator Information
+A standardized protocol for exchanging cyber threat intelligence over HTTPS.
+
+TCP/IP
+Transmission Control Protocol/Internet Protocol
+The foundational suite of communication protocols used for the Internet and similar computer networks.
+
+TGT
+Ticket Granting Ticket
+A special type of Kerberos ticket that allows a client to obtain service tickets for other services without re-authenticating.
+
+TKIP
+Temporal Key Integrity Protocol
+An encryption protocol used in the IEEE 802.11 wireless networking standard, designed to replace WEP.
+
+TLS
+Transport Layer Security
+A cryptographic protocol designed to provide communications security over a computer network, widely used for secure web browsing and other applications.
+
+TOC
+Time-of-check
+A security vulnerability that occurs when the time at which a condition is checked differs from the time at which the condition is used, leading to potential exploits.
+
+TOTP
+Time-based One-time Password
+An algorithm that computes a one-time password from a shared secret key and the current time, commonly used for two-factor authentication.
+
+TOU
+Time-of-use
+A pricing strategy that varies the price of a service or commodity based on the time of day or season, often used in utility billing.
+
+TPM
+Trusted Platform Module
+An international standard for a secure cryptoprocessor, a dedicated microcontroller designed to secure hardware by integrating cryptographic keys into devices.
+
+TTP
+Tactics, Techniques, and Procedures
+A framework used in cybersecurity to describe the behavior of adversaries, helping to understand and defend against attacks.
+
+TSIG
+Transaction Signature
+A mechanism to authenticate DNS updates and responses, using shared secret keys to provide cryptographic integrity.
+
+UAT
+User Acceptance Testing
+The final stage of software testing where real users test the software to ensure it meets their requirements and can be used in a real-world scenario.
+
+UAV
+Unmanned Aerial Vehicle
+An aircraft without a human pilot aboard, commonly known as a drone.
+
+UDP
+User Datagram Protocol
+A minimalist transport layer protocol that provides a simple, unreliable, datagram-oriented service, often used for applications where speed is more important than reliability.
+
+UEFI
+Unified Extensible Firmware Interface
+A software interface between an operating system and platform firmware, replacing the traditional BIOS.
+
+UEM
+Unified Endpoint Management
+A modern approach to managing and securing all endpoints from a single console, including desktops, laptops, smartphones, and tablets.
+
+UPS
+Uninterruptable Power Supply
+An electrical apparatus that provides emergency power to a load when the input power source or mains power fails.
+
+URI
+Uniform Resource Identifier
+A string of characters used to identify a name or a web resource.
+
+URL
+Universal Resource Locator
+A specific type of URI that specifies the location of a resource on a computer network and a mechanism for retrieving it.
+
+USB
+Universal Serial Bus
+An industry standard that establishes specifications for cables, connectors and protocols for connection, communication and power supply between computers and electronic devices.
+
+USB OTG
+USB On the Go
+A specification that allows USB devices, such as tablets or smartphones, to act as a host, allowing other USB devices, such as USB flash drives, digital cameras, mice or keyboards, to be attached to them.
+
+UTM
+Unified Threat Management
+A single security appliance that integrates multiple security features, such as firewall, intrusion prevention, and antivirus, into one solution.
+
+UTP
+Unshielded Twisted Pair
+A type of copper cable used in local area networks (LANs) and telephone connections, consisting of pairs of wires twisted together to reduce electromagnetic interference.
+
+VBA
+Visual Basic for Applications
+An implementation of Microsoft's event-driven programming language Visual Basic 6, built into most Microsoft Office applications.
+
+VDE
+Virtual Desktop Environment
+A software-defined desktop environment that can be accessed remotely, allowing users to work from any location.
+
+VDI
+Virtual Desktop Infrastructure
+A technology that hosts desktop environments on a central server, allowing users to access their desktops from various devices.
+
+VLAN
+Virtual Local Area Network
+A logical grouping of network devices that appear to be on the same local area network despite their geographical separation.
+
+VLSM
+Variable Length Subnet Masking
+A technique that allows network administrators to divide an IP address space into subnets of different sizes, optimizing IP address usage.
+
+VM
+Virtual Machine
+An emulation of a computer system, providing the functionality of a physical computer.
+
+VoIP
+Voice over IP
+A methodology and group of technologies for the delivery of voice communications and multimedia sessions over Internet Protocol (IP) networks.
+
+VPC
+Virtual Private Cloud
+A private sub-section of a public cloud that allows users to launch resources in a virtual network that they define.
+
+VPN
+Virtual Private Network
+A technology that creates a secure, encrypted connection over a less secure network, such as the internet, allowing remote users to access a private network securely.
+
+VTC
+Video Teleconferencing
+The live, visual connection between two or more people residing in separate locations for the purpose of communication.
+
+WAF
+Web Application Firewall
+A firewall that monitors, filters, and blocks HTTP traffic to and from a web application, protecting it from various web-based attacks.
+
+WAP
+Wireless Access Point
+A networking hardware device that allows a Wi-Fi compliant device to connect to a wired network.
+
+WEP
+Wired Equivalent Privacy
+A security algorithm for IEEE 802.11 wireless networks, now considered insecure and largely replaced by WPA/WPA2.
+
+WIDS
+Wireless Intrusion Detection System
+A system that monitors radio frequency spectrum for unauthorized access points and wireless attacks.
+
+WIPS
+Wireless Intrusion Prevention System
+A system that actively blocks or prevents unauthorized access and attacks on wireless networks.
+
+WO
+Work Order
+A document that authorizes and tracks work to be performed, often used in maintenance and service industries.
+
+WPA
+Wi-Fi Protected Access
+A security protocol developed by the Wi-Fi Alliance to secure wireless computer networks, improving upon WEP.
+
+WPS
+Wi-Fi Protected Setup
+A network security standard to create a secure wireless home network, simplifying the connection process but with known vulnerabilities.
+
+WTLS
+Wireless TLS
+A security layer for wireless application protocol (WAP) that provides secure communication for mobile devices, similar to TLS for wired networks.
+
+XDR
+Extended Detection and Response
+A unified security platform that automatically collects and correlates data across multiple security layers (endpoint, network, cloud, email) to provide broader visibility and faster threat detection and response.
+
+XML
+Extensible Markup Language
+A markup language that defines a set of rules for encoding documents in a format that is both human-readable and machine-readable.
+
+XOR
+Exclusive Or
+A logical operation that outputs true only when inputs differ, commonly used in cryptography for its reversible property.
+
+XSRF
+Cross-site Request Forgery
+An attack that forces an end-user to execute unwanted actions on a web application in which they're currently authenticated, also known as CSRF.
+
+XSS
+Cross-site Scripting
+A type of security vulnerability typically found in web applications, enabling attackers to inject client-side scripts into web pages viewed by other users.
